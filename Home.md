@@ -5,3 +5,6 @@ Aquí podrás encontrar toda la información referente al desarrollo de este pro
 ## Índice de navegación
 
 [Explicación del proyecto](/proyecto.md)
+
+[Primera pagina](./Primer-pagina-de-la-wiki)
+
